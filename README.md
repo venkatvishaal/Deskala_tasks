@@ -1,6 +1,6 @@
 Deskala Task -1
 
-Create a CRUD operation for Sudent Details
+Created a CRUD operation for Sudent Details
 
 Used Node.JS to run the server and express to create REST API to handle the routes
 
